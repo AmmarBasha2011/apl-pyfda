@@ -1,20 +1,20 @@
 {
-  "name": "pyfda",
-  "package": "pyfda",
-  "version": "1.0.0",
-  "title": "مكتبة pyfda للغة APL",
-  "description": "مكتبة pyfda للغة APL. كلمات عربية للغة APL تلف حزمة pyfda.",
-  "entry": "pyfda_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyfda"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyfda"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyfda"
+ "name": "pyfda",
+ "package": "pyfda",
+ "version": "1.0.0",
+ "title": "مكتبة pyfda للغة APL",
+ "description": "تصميم مرشّحات الإشارات الرقمية بأسماء عربية: الاستجابة والرسم ثلاثي الأبعاد.",
+ "entry": "pyfda_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyfda"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyfda"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyfda"
 }
